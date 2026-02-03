@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой профиль</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <h1>Личная карточка студента</h1>
+        </header>
+        <main>
+          <table class="profile-table">
+            <tr class="main-row"> 
+                <td class="photo-cell">
+                    <div class="photo-wrapper">
+                        <img src="material/image.png" alt="Фото профиля">
+                    </div>
+                    <div class="name-text">
+                        <a href="material/Флаг Республики Беларусь.Футаж.mp4" target="_blank" class="name-link">Матвей</a>
+                    </div>
+                </td>
+                <td class="info-cell">
+                    <div class="info-block">
+                        <div class="section-title">📅 Дата рождения</div>
+                        <div id="birthday-click" class="info-data">31 май 2012 года</div>
+                         <audio id="birthday-audio" src="material/song.mp3"></audio>
+                    </div>
+                    <div class="info-block">
+                        <div class="section-title">🕒 Мой график</div>
+                        <a href="timetable.html" class="link-button">📅 Расписание занятий</a>
+                    </div>
+                    <div class="info-block">
+                        <div class="section-title">🎨 Любимые цвета</div>
+                        <ol class="custom-list">
+                            <li>Чорный</li>
+                            <li>Красный</li>
+                        </ol>
+                    </div>
+                    <div class="info-block">
+                        <div class="section-title">💻 Мои навыки</div>
+                        <ol class="custom-list">
+                            <li>HTML (знаю теги)</li>
+                            <li>CSS (учу стили)</li>
+                            <li>Умею гуглить</li>
+                        </ol>
+                    </div>
+                    <div class="info-block">
+                        <div class="section-title">🎮 Мои хобби</div>
+                        <ul class="custom-list">
+                            <li>Программирование</li>
+                            <li>Робототехника</li>
+                        </ul>
+                    </div>
+                </td>
+            </tr> 
+          </table>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
